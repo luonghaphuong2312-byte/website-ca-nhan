@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ &amp; Góp ý</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>HỒ SƠ CÁ NHÂN &amp; TRƯỜNG THPT</h1>
+        <p>Đồ án học phần môn Thiết kế Ứng dụng Website</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Giới thiệu</a>
+        <a href="school.html">Trường THPT</a>
+        <a href="hobbies.html">Sở thích</a>
+        <a href="sports.html">Nấu ăn &amp; Thưởng thức</a>
+        <a href="contact.html" class="active">Liên hệ &amp; Góp ý</a>
+    </nav>
+
+    <div class="page-layout">
+        <aside class="sidebar">
+            <div class="side-box">
+                <h3>Điều hướng nhanh</h3>
+                <ul class="side-tabs">
+                    <li><a href="#form-lien-he">› Gửi tin nhắn &amp; góp ý</a></li>
+                    <li><a href="#thong-tin-lien-he">› Thông tin liên hệ</a></li>
+                </ul>
+            </div>
+
+            <div class="side-box">
+                <h3>Kênh kết nối</h3>
+                <ul class="meta-list">
+                    <li><strong>Email:</strong> luonghaphuong2312@gmail.com</li>
+                    <li><strong>Mạng xã hội:</strong> Phuong Luong</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <section id="form-lien-he" class="card">
+                <span class="badge">Phản hồi</span>
+                <h2>Gửi lời nhắn hoặc góp ý</h2>
+                <p>Mọi ý kiến đóng góp của bạn sẽ giúp website hoàn thiện hơn.</p>
+
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="fullname">Họ và tên</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="nhapemail@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="topic">Chủ đề</label>
+                        <select id="topic" name="topic">
+                            <option value="gopy">Góp ý giao diện &amp; nội dung</option>
+                            <option value="hoidap">Hỏi đáp</option>
+                            <option value="ketnoi">Kết nối giao lưu</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Nội dung</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Nhập nội dung góp ý hoặc câu hỏi..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Gửi thông tin</button>
+                </form>
+            </section>
+
+            <section id="thong-tin-lien-he" class="card">
+                <span class="badge">Thông tin</span>
+                <h2>Liên hệ trực tiếp</h2>
+                <p><strong>Sinh viên thực hiện:</strong> Lương Hà Phương - Lớp CNTT3.K24</p>
+                <p><strong>Email:</strong> luonghaphuong2312@gmail.com</p>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Bài tập lớn Thiết kế Ứng dụng Web 1 | Sinh viên: Lương Hà Phương </p>
+    </footer>
+</body>
+</html>
